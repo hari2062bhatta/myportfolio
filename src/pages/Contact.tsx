@@ -1,5 +1,5 @@
 
-import { useState, type FormEvent } from "react";
+import { useState, } from "react";
 import emailjs from "@emailjs/browser";
 import {
   FaEnvelope,
