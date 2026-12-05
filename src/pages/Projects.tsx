@@ -5,7 +5,7 @@ const projects = [
     title: "Everest Momo",
     category: "MERN Stack E-commerce",
     description:
-      "A full-stack momo restaurant website that allows customers to explore food items, view the menu, and place orders online. Built with a responsive interface and backend API integration.",
+      "A full-stack momo restaurant website that allows customers to explore food items, view the menu, and place orders online. Built with a responsive interface and backend API integration with deplyoments.",
     technologies: [
       "React",
       "JavaScript",
@@ -15,7 +15,7 @@ const projects = [
       "Tailwind CSS",
     ],
     github: "https://github.com/hari2062bhatta/everest_momo_frontend",
-    live: "",
+    live: "https://everest-momo-frontend-hari.vercel.app/",
   },
   {
   number: "02",
@@ -43,7 +43,7 @@ const projects = [
     title: "Electronic Store",
     category: "Full Stack E-commerce",
     description:
-      "An electronics e-commerce application where users can browse products, view product details, manage their shopping cart, and place orders. Includes authentication and product management with deplyoment.",
+      "An electronics e-commerce application where users can browse products, view product details, manage their shopping cart, and place orders. Includes authentication and product management .",
     technologies: [
       "React",
       "TypeScript",
@@ -52,8 +52,8 @@ const projects = [
       "MongoDB",
       "Tailwind CSS",
     ],
-    github: "",
-    live: "https://everest-momo-frontend-hari.vercel.app/",
+    github: "https://github.com/hari2062bhatta/electronic_store_frontend",
+    live: "",
   },
 ];
 
