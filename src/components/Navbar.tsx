@@ -10,6 +10,7 @@ const Navbar = () => {
     { name: "Home", href: "#home" },
     { name: "About", href: "#about" },
     { name: "Projects", href: "#projects" },
+    {name:"Certification",href:"#certificaton"},
     { name: "Contact", href: "#contact" },
   ];
 

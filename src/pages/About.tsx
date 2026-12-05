@@ -1,6 +1,10 @@
 
-import about from "../assets/aboutme.jpeg";
-import { FaCode, FaGraduationCap, FaLaptopCode } from "react-icons/fa";
+import {
+  FaCode,
+  FaGraduationCap,
+  FaLaptopCode,
+  FaLightbulb,
+} from "react-icons/fa";
 
 const About = () => {
   return (
@@ -23,24 +27,10 @@ const About = () => {
           <div className="w-16 h-1 bg-blue-500 mt-5"></div>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-14 items-center">
+        <div className="grid lg:grid-cols-2 gap-14 items-start">
 
-          {/* Left Image */}
-          <div className="relative max-w-md mx-auto w-full">
-
-            <div className="absolute -top-4 -left-4 w-full h-full border border-blue-500/40"></div>
-
-            <img
-              src={about}
-              alt="Hari Bhatta"
-              className="relative w-full h-[400px] md:h-[480px] object-cover"
-            />
-
-          </div>
-
-          {/* Right Content */}
+          {/* Introduction */}
           <div>
-
             <h3 className="text-2xl md:text-3xl font-semibold leading-snug mb-6">
               I'm Hari Bhatta, a passionate{" "}
               <span className="text-blue-400">
@@ -49,71 +39,129 @@ const About = () => {
             </h3>
 
             <p className="text-slate-400 leading-8 mb-5">
-              I am a BSc CSIT student at Bhaktapur Multiple Campus,
-              affiliated with Tribhuvan University. I enjoy developing
-              modern web applications and solving real-world problems
-              through technology.
+              I am a BSc CSIT undergraduate at Bhaktapur Multiple
+              Campus, affiliated with Tribhuvan University, Nepal.
+              I enjoy building modern web applications and solving
+              real-world problems through technology.
             </p>
 
-            <p className="text-slate-400 leading-8 mb-8">
-              My main focus is full-stack web development using
-              JavaScript, TypeScript, React, Node.js, Express.js and
-              MongoDB. I am continuously learning new technologies
-              and improving my development skills through practical projects.
+            <p className="text-slate-400 leading-8 mb-6">
+              My primary focus is full-stack web development using
+              JavaScript, TypeScript, React, Node.js, Express.js,
+              and MongoDB. I enjoy working on both frontend and
+              backend development, building REST APIs, and
+              implementing practical application features.
             </p>
 
-            {/* Information Cards */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <p className="text-slate-400 leading-8">
+              I believe in continuous learning and improving my
+              problem-solving skills by building real-world projects
+              and exploring new technologies.
+            </p>
 
-              <div className="border border-slate-800 p-5 hover:border-blue-500/50 transition">
-                <FaGraduationCap color="text-blue-400 text-2xl mb-3" />
-                <h4 className="text-white font-semibold mb-1">
-                  Education
+            {/* Development Focus */}
+            <div className="mt-10 flex items-center gap-4 border-l-2 border-blue-500 pl-5">
+              <FaLightbulb className="text-blue-400 text-2xl shrink-0" />
+              <div>
+                <h4 className="font-semibold text-white">
+                  Always Learning, Always Building
                 </h4>
-                <p className="text-sm text-slate-400">
-                  BSc CSIT
-                </p>
-                <p className="text-xs text-slate-500 mt-1">
-                  Tribhuvan University
+                <p className="text-sm text-slate-400 mt-1">
+                  Focused on writing better code and building useful applications.
                 </p>
               </div>
+            </div>
+          </div>
 
-              <div className="border border-slate-800 p-5 hover:border-blue-500/50 transition">
-                <FaLaptopCode color="text-blue-400 text-2xl mb-3" />
-                <h4 className="text-white font-semibold mb-1">
-                  Development
-                </h4>
-                <p className="text-sm text-slate-400">
-                  Full Stack Development
-                </p>
-                <p className="text-xs text-slate-500 mt-1">
-                  MERN Stack & TypeScript
-                </p>
+          {/* Education & Development */}
+          <div className="space-y-5">
+
+            {/* Education Card */}
+            <div className="border border-slate-800 bg-[#0d121d] p-6 hover:border-blue-500/50 transition duration-300">
+              <div className="flex items-center gap-4 mb-5">
+                <div className="bg-blue-500/10 p-4 rounded-lg">
+                  <FaGraduationCap className="text-blue-400 text-2xl" />
+                </div>
+                <div>
+                  <h4 className="text-xl font-semibold">
+                    Education
+                  </h4>
+                  <p className="text-sm text-slate-500">
+                    Academic Background
+                  </p>
+                </div>
               </div>
 
+              <h5 className="text-white font-semibold text-lg">
+                Bachelor of Science in Computer Science and Information Technology
+              </h5>
+
+              <p className="text-blue-400 mt-2">
+                Bhaktapur Multiple Campus
+              </p>
+
+              <p className="text-sm text-slate-400 mt-1">
+                Tribhuvan University, Nepal
+              </p>
+
+              <div className="mt-4 pt-4 border-t border-slate-800">
+                <span className="text-sm text-slate-400">
+                  BSc CSIT · 8th Semester
+                </span>
+              </div>
             </div>
 
-            {/* Skills */}
-            <div className="mt-8">
-              <h4 className="text-white font-semibold mb-4 flex items-center gap-2">
-                <FaCode color="text-blue-400" />
-                Technologies I Work With
-              </h4>
+            {/* Development Card */}
+            <div className="border border-slate-800 bg-[#0d121d] p-6 hover:border-blue-500/50 transition duration-300">
+              <div className="flex items-center gap-4 mb-5">
+                <div className="bg-blue-500/10 p-4 rounded-lg">
+                  <FaLaptopCode className="text-blue-400 text-2xl" />
+                </div>
+                <div>
+                  <h4 className="text-xl font-semibold">
+                    Development
+                  </h4>
+                  <p className="text-sm text-slate-500">
+                    What I Do
+                  </p>
+                </div>
+              </div>
+
+              <h5 className="text-white font-semibold text-lg">
+                Full Stack Web Development
+              </h5>
+
+              <p className="text-slate-400 text-sm mt-2 leading-7">
+                Building responsive user interfaces, developing
+                RESTful APIs, managing databases, and implementing
+                authentication systems.
+              </p>
+            </div>
+
+            {/* Technologies */}
+            <div className="border border-slate-800 bg-[#0d121d] p-6 hover:border-blue-500/50 transition duration-300">
+              <div className="flex items-center gap-3 mb-5">
+                <FaCode className="text-blue-400 text-xl" />
+                <h4 className="text-xl font-semibold">
+                  Technologies I Work With
+                </h4>
+              </div>
 
               <div className="flex flex-wrap gap-3">
                 {[
                   "JavaScript",
                   "TypeScript",
-                  "React",
+                  "React.js",
                   "Node.js",
                   "Express.js",
                   "MongoDB",
                   "Tailwind CSS",
-                  "Git",
+                  "Git & GitHub",
+                  "REST APIs",
                 ].map((skill) => (
                   <span
                     key={skill}
-                    className="border border-slate-700 text-slate-300 px-4 py-2 text-sm hover:border-blue-500 hover:text-blue-400 transition"
+                    className="border border-slate-700 bg-slate-800/30 text-slate-300 px-4 py-2 rounded-md text-sm hover:border-blue-500 hover:text-blue-400 transition"
                   >
                     {skill}
                   </span>

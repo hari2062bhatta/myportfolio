@@ -18,8 +18,29 @@ const projects = [
     github: "https://github.com/hari2062bhatta/everest_momo_frontend",
     live: "",
   },
+//   {
+//   number: "03",
+//   title: "Cyberbullying Detection System",
+//   category: "MERN Stack + Machine Learning",
+//   description:
+//     "A social media-style web application developed as a final-year project to detect cyberbullying in user-generated text. I handled the MERN stack development, including frontend interfaces, backend APIs, database integration, and application functionality. The system uses TF-IDF feature extraction and Logistic Regression for text classification to identify potentially harmful content.",
+//   technologies: [
+//     "React",
+//     "JavaScript",
+//     "Node.js",
+//     "Express.js",
+//     "MongoDB",
+//     "Python",
+//     "FastAPI",
+//     "Scikit-learn",
+//     "Logistic Regression",
+//     "Tailwind CSS",
+//   ],
+//   github: "",
+//   live: "",
+// },
   {
-    number: "02",
+    number: "03",
     title: "Electronic Store",
     category: "Full Stack E-commerce",
     description:
