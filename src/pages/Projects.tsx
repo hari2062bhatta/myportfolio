@@ -43,7 +43,7 @@ const projects = [
     title: "Electronic Store",
     category: "Full Stack E-commerce",
     description:
-      "An electronics e-commerce application where users can browse products, view product details, manage their shopping cart, and place orders. Includes authentication and product management.",
+      "An electronics e-commerce application where users can browse products, view product details, manage their shopping cart, and place orders. Includes authentication and product management with deplyoment.",
     technologies: [
       "React",
       "TypeScript",
@@ -53,7 +53,7 @@ const projects = [
       "Tailwind CSS",
     ],
     github: "",
-    live: "",
+    live: "https://everest-momo-frontend-hari.vercel.app/",
   },
 ];
 
@@ -111,7 +111,7 @@ const Projects = () => {
                       aria-label={`${project.title} live demo`}
                       className="text-slate-400 hover:text-blue-400 transition"
                     >
-                      <FaExternalLinkAlt size={18} />
+                     <FaExternalLinkAlt size={18} />
                     </a>
                   )}
                 </div>
@@ -125,7 +125,7 @@ const Projects = () => {
                 {project.title}
               </h3>
 
-              <p className="text-slate-400 leading-7 text-sm md:text-base mb-9 flex-grow">
+              <p className="text-slate-400 leading-7 text-sm md:text-base mb-9 grow">
                 {project.description}
               </p>
 
