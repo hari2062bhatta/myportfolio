@@ -35,7 +35,7 @@ const projects = [
     "Logistic Regression",
     "Tailwind CSS",
   ],
-  github: "",
+  github: "https://github.com/hari2062bhatta/final_yeaer_project",
   live: "",
 },
 {
