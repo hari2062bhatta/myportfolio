@@ -53,7 +53,7 @@ const projects = [
       "TypeScript",
       "Node.js",
       "Express.js",
-      "MongoDB",
+      "PostgreSQL",
       "Tailwind CSS",
     ],
     github: "https://github.com/hari2062bhatta/electronic_store_frontend",
