@@ -155,6 +155,7 @@ const About = () => {
                   "Node.js",
                   "Express.js",
                   "MongoDB",
+                  "PostgresSQL",
                   "Tailwind CSS",
                   "Git & GitHub",
                   "REST APIs",
