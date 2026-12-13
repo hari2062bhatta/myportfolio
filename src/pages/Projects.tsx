@@ -56,7 +56,7 @@ const projects = [
       "PostgreSQL",
       "Tailwind CSS",
     ],
-    github: "https://github.com/hari2062bhatta/electronic_store_frontend",
+    github: "https://github.com/hari2062bhatta/electronic_store_backend-neon",
     live: "",
     status: "In Progress",
   },
